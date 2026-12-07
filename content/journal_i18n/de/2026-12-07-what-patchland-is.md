@@ -3,6 +3,7 @@ title: Was für ein Spiel Patchland ist
 summary: Patchland ist ein Offline-Gebietsspiel mit Papierschnipseln. In der Reichsschlacht trittst du gegen benachbarte KI-Lords an, und jede gewonnene Region landet auf einer einzigen Reichskarte.
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## In einem Satz
 

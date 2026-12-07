@@ -3,6 +3,7 @@ title: Quel genre de jeu est Patchland
 summary: Patchland est un jeu de territoire hors ligne qui se joue avec des morceaux de papier. Dans la bataille du royaume, vous affrontez les seigneurs IA et chaque région gagnée s'ajoute à une seule carte du royaume.
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## En une phrase
 

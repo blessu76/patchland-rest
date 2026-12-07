@@ -3,6 +3,7 @@ title: Que tipo de jogo é Patchland
 summary: Patchland é um jogo de território offline jogado com pedaços de papel. Na batalha do reino você enfrenta os lordes de IA, e cada região que ganha se soma a um único mapa do reino.
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## Em uma frase
 

@@ -3,6 +3,7 @@ title: Qué clase de juego es Patchland
 summary: Patchland es un juego de territorio sin conexión que se juega con trozos de papel. En la batalla del reino te enfrentas a los señores de la IA y cada región que ganas se suma a un único mapa del reino.
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## En una frase
 

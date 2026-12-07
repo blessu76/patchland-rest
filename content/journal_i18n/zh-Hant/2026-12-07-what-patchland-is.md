@@ -3,6 +3,7 @@ title: Patchland是什麼樣的遊戲
 summary: Patchland是用色紙碎片擴張領土的離線占地遊戲。在領地戰中與鄰近的領主AI對戰，贏下的區域會疊在同一張領地地圖上。
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## 一句話說明
 

@@ -3,6 +3,7 @@ title: Patchland Itu Permainan Seperti Apa
 summary: Patchland adalah permainan wilayah offline yang dimainkan dengan serpihan kertas. Dalam Pertempuran Wilayah kamu menghadapi raja AI, dan setiap kawasan yang kamu menangkan terkumpul di satu peta wilayah.
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## Dalam satu kalimat
 

@@ -3,6 +3,7 @@ title: Patchland là trò chơi thế nào
 summary: Patchland là một trò chơi giành đất ngoại tuyến chơi bằng những mẩu giấy màu. Trong trận lãnh địa bạn đấu với các lãnh chúa AI, và mỗi vùng thắng được sẽ chồng lên một bản đồ lãnh địa duy nhất.
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## Một câu thôi
 

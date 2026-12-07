@@ -3,6 +3,7 @@ title: Patchland Nasıl Bir Oyun
 summary: Patchland, kağıt parçalarıyla oynanan çevrimdışı bir toprak kapma oyunudur. Diyar Savaşı'nda komşu yapay zekâ beyleriyle karşılaşır ve kazandığın her bölge tek bir diyar haritasına eklenir.
 date: 2026-12-07
 copy_review: iris 2026-12-07
+published_at: 2026-12-07T14:07:56+09:00
 ---
 ## Tek cümlede
 
