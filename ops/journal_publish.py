@@ -189,9 +189,15 @@ def publish():
         return 1
     src.unlink()  # only after the push succeeded: a failure leaves the post queued for retry
     log("published %s" % dest.name)
-    left = len(queued())
-    if left <= LOW_WATER:
-        alert("queue low: %d post(s) left" % left)
+    # The post is already pushed and dequeued: the low-water notice below is advisory bookkeeping.
+    # A real I/O/encoding failure here (queue read race, ALERT write) must not flip this success back
+    # to a failure — the caller would otherwise retry and publish a second post the same day.
+    try:
+        left = len(queued())
+        if left <= LOW_WATER:
+            alert("queue low: %d post(s) left" % left)
+    except (OSError, UnicodeError) as e:
+        log("low-water notice skipped (advisory): %r" % e)
     return 0
 
 

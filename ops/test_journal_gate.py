@@ -223,6 +223,25 @@ class PublishFlow(unittest.TestCase):
         self.assertIn("date: %s" % today, moved)
         self.assertIn("copy_review: iris 2026-11-14", moved)
 
+    def test_alert_failure_after_push_keeps_success_and_second_candidate_queued(self):
+        # Dane's repro: after a successful push + queue delete, a low-water ALERT failure used to
+        # flip publish() to a failure, so the next retry consumed the second post the same day.
+        import journal_publish as j
+        from unittest import mock
+        t = Path(tempfile.mkdtemp())
+        origin = self.origin(t)
+        q = t / "queue"
+        q.mkdir()
+        (q / "01-first.md").write_text("---\ntitle: One\ncopy_review: iris 2026-11-14\n---\nbody\n")
+        (q / "02-second.md").write_text("---\ntitle: Two\ncopy_review: iris 2026-11-15\n---\nbody\n")
+        j.QUEUE, j.CLONE, j.REMOTE = q, t / "clone", str(origin)
+        with mock.patch.object(j, "alert", side_effect=OSError("ALERT write failed")):
+            self.assertEqual(j.main(), 0)  # push succeeded -> success is kept despite the ALERT failure
+        # exactly one post was published, the second candidate is still queued (not consumed)
+        self.assertFalse((q / "01-first.md").exists())
+        self.assertTrue((q / "02-second.md").exists())
+        self.assertEqual(len(j.queued()), 1)
+
 
 class DryRun(unittest.TestCase):
     """--dry-run: the whole publish runs in a throwaway clone; origin, queue, real clone and ALERT stay untouched."""
