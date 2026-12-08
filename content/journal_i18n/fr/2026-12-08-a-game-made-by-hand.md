@@ -3,6 +3,7 @@ title: À la poursuite du fait main
 summary: Cette note décrit ce que nous avons regardé en façonnant l'apparence et la sensation de Patchland. Elle traite de la texture du papier découpé à la main, d'une partie qui démarre sur l'appareil et du résultat laissé sur la carte du royaume.
 date: 2026-12-08
 copy_review: iris 2026-12-07
+published_at: 2026-12-08T13:08:07+09:00
 ---
 ## Un critère
 

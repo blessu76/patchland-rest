@@ -3,6 +3,7 @@ title: Theo Đuổi Cảm Giác Thủ Công
 summary: Ghi chú này nói về những gì chúng tôi xem khi tạo hình diện mạo và cảm giác của Patchland. Nội dung gồm chất giấy cắt bằng tay, một ván bắt đầu ngay trên máy, và kết quả còn lại trên bản đồ lãnh địa.
 date: 2026-12-08
 copy_review: iris 2026-12-07
+published_at: 2026-12-08T13:08:07+09:00
 ---
 ## Một tiêu chí
 

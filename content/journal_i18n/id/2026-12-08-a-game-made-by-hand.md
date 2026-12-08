@@ -3,6 +3,7 @@ title: Mengejar Rasa Buatan Tangan
 summary: Catatan ini tentang apa yang kami perhatikan saat membentuk tampilan dan rasa Patchland. Isinya soal tekstur kertas yang dipotong tangan, satu ronde yang dimulai di perangkat, dan hasil yang tertinggal di peta wilayah.
 date: 2026-12-08
 copy_review: iris 2026-12-07
+published_at: 2026-12-08T13:08:07+09:00
 ---
 ## Satu patokan
 

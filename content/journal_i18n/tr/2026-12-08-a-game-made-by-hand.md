@@ -3,6 +3,7 @@ title: El Yapımı Hissinin Peşinde
 summary: Bu not, Patchland'in görünüşünü ve hissini biçimlendirirken nelere baktığımızı anlatır. Elle kesilmiş kağıt dokusunu, cihazda başlayan bir turu ve diyar haritasında kalan sonucu ele alır.
 date: 2026-12-08
 copy_review: iris 2026-12-07
+published_at: 2026-12-08T13:08:07+09:00
 ---
 ## Tek bir ölçüt
 

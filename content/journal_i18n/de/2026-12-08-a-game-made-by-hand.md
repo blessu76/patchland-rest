@@ -3,6 +3,7 @@ title: Dem Gefühl von Handgemachtem nach
 summary: Diese Notiz beschreibt, was wir beim Gestalten von Aussehen und Gefühl Patchlands betrachtet haben. Sie handelt von der Papierstruktur wie von Hand geschnitten, einer Runde, die auf dem Gerät beginnt, und dem Ergebnis auf der Reichskarte.
 date: 2026-12-08
 copy_review: iris 2026-12-07
+published_at: 2026-12-08T13:08:07+09:00
 ---
 ## Ein Maßstab
 

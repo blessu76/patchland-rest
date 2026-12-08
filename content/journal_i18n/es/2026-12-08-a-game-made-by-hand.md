@@ -3,6 +3,7 @@ title: Tras la sensación de lo hecho a mano
 summary: Esta nota trata de lo que miramos al dar forma a cómo se ve y se siente Patchland. Aborda la textura del papel cortado a mano, una ronda que empieza en el dispositivo y el resultado que queda en el mapa del reino.
 date: 2026-12-08
 copy_review: iris 2026-12-07
+published_at: 2026-12-08T13:08:07+09:00
 ---
 ## Un criterio
 

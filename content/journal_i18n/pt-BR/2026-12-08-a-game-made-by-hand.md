@@ -3,6 +3,7 @@ title: Atrás da Sensação de Feito à Mão
 summary: Esta nota trata do que olhamos ao moldar a aparência e a sensação de Patchland. Ela aborda a textura do papel cortado à mão, uma rodada que começa no aparelho e o resultado que fica no mapa do reino.
 date: 2026-12-08
 copy_review: iris 2026-12-07
+published_at: 2026-12-08T13:08:07+09:00
 ---
 ## Um critério
 
