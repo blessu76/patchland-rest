@@ -3,6 +3,7 @@ title: Panduan untuk Beberapa Ronde Pertama
 summary: Catatan ini mengumpulkan hal yang membantu di awal. Isinya tips awal untuk empat mode di catatan ini, dan bahwa tiap mode mengambil tanah dengan caranya sendiri.
 date: 2026-12-09
 copy_review: iris 2026-12-07
+published_at: 2026-12-09T12:53:18+09:00
 ---
 ## Latihan dulu
 

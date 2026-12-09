@@ -3,6 +3,7 @@ title: Ein Leitfaden für die ersten Runden
 summary: Diese Notiz sammelt, was am Anfang hilft. Sie behandelt frühe Tipps für die vier Spielarten in dieser Notiz und den Punkt, dass jede Spielart Land auf ihre eigene Weise nimmt.
 date: 2026-12-09
 copy_review: iris 2026-12-07
+published_at: 2026-12-09T12:53:18+09:00
 ---
 ## Erst üben
 

@@ -3,6 +3,7 @@ title: Um guia para as primeiras rodadas
 summary: Esta nota reúne o que ajuda no começo. Ela traz dicas iniciais para os quatro modos desta nota, e o fato de que cada modo toma a terra do seu jeito.
 date: 2026-12-09
 copy_review: iris 2026-12-07
+published_at: 2026-12-09T12:53:18+09:00
 ---
 ## Praticar primeiro
 

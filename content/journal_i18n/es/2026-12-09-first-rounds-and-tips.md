@@ -3,6 +3,7 @@ title: Una guía para las primeras partidas
 summary: Esta nota reúne lo que ayuda al empezar. Trata los consejos iniciales para los cuatro modos de esta nota, y que cada modo toma tierra a su manera.
 date: 2026-12-09
 copy_review: iris 2026-12-07
+published_at: 2026-12-09T12:53:18+09:00
 ---
 ## Primero, practicar
 

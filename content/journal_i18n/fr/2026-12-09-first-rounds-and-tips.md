@@ -3,6 +3,7 @@ title: Un guide pour les premières parties
 summary: Cette note rassemble ce qui aide au début. Elle traite des premiers conseils pour les quatre modes de cette note, et du fait que chaque mode prend le terrain à sa façon.
 date: 2026-12-09
 copy_review: iris 2026-12-07
+published_at: 2026-12-09T12:53:18+09:00
 ---
 ## D'abord, s'essayer
 

@@ -3,6 +3,7 @@ title: Hướng Dẫn Cho Vài Ván Đầu
 summary: Ghi chú này gom những điều giúp ích lúc mới bắt đầu. Nội dung gồm mẹo mở đầu cho bốn cách chơi trong bài, và việc mỗi cách chơi lấy đất theo cách riêng.
 date: 2026-12-09
 copy_review: iris 2026-12-07
+published_at: 2026-12-09T12:53:18+09:00
 ---
 ## Tập trước đã
 

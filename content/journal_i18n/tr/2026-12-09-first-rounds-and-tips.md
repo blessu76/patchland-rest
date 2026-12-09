@@ -3,6 +3,7 @@ title: İlk Turlar İçin Bir Kılavuz
 summary: Bu not, başlangıçta işe yarayanları toplar. Bu nottaki dört mod için başlangıç ipuçlarını ve her modun toprağı kendi yöntemiyle aldığını ele alır.
 date: 2026-12-09
 copy_review: iris 2026-12-07
+published_at: 2026-12-09T12:53:18+09:00
 ---
 ## Önce deneyin
 
