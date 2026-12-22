@@ -1,8 +1,9 @@
 ---
 title: La couleur que vous choisissez aujourd'hui, celle que vous atteindrez ensuite
 summary: Dans Propagation, comparez deux couleurs par les morceaux que vous prenez maintenant et ceux que vous pourriez atteindre ensuite. La note traite aussi du fait que choisir une couleur met tout votre terrain de cette couleur, et que vous ne pouvez pas reprendre la même couleur à la manche suivante.
-date: 2026-12-13
+date: 2026-12-22
 copy_review: iris 2026-12-19
+published_at: 2026-12-22T14:51:53+09:00
 ---
 ## Une couleur change le plateau
 

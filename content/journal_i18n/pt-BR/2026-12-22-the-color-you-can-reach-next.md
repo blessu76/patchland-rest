@@ -1,8 +1,9 @@
 ---
 title: A cor que você escolhe hoje, a cor que alcança depois
 summary: Em Espalhar, compare duas cores pelos pedaços que você pega agora e pelos que poderia alcançar depois. A nota também trata de que escolher uma cor deixa sua terra inteira daquela cor e de que, na rodada seguinte, você não pode escolher a mesma de novo.
-date: 2026-12-13
+date: 2026-12-22
 copy_review: iris 2026-12-19
+published_at: 2026-12-22T14:51:53+09:00
 ---
 ## Uma cor muda o tabuleiro
 

@@ -1,8 +1,9 @@
 ---
 title: Màu bạn chọn hôm nay, màu bạn chạm tới lần sau
 summary: Trong Lan Màu, so hai màu bằng những mẩu bạn lấy ngay bây giờ và những mẩu bạn có thể chạm tới lần sau. Ghi chú cũng nói rằng chọn một màu biến cả đất của bạn thành màu đó, và lượt sau bạn không thể chọn lại chính màu ấy.
-date: 2026-12-13
+date: 2026-12-22
 copy_review: iris 2026-12-19
+published_at: 2026-12-22T14:51:53+09:00
 ---
 ## Một màu đổi cả bàn
 

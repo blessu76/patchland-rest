@@ -1,8 +1,9 @@
 ---
 title: Warna yang kamu pilih hari ini, warna yang kamu capai nanti
 summary: Di Sebar, bandingkan dua warna lewat serpihan yang kamu ambil sekarang dan yang bisa kamu capai nanti. Catatan ini juga membahas bahwa memilih warna membuat seluruh tanahmu menjadi warna itu, dan di ronde berikutnya kamu tak bisa memilih warna yang sama lagi.
-date: 2026-12-13
+date: 2026-12-22
 copy_review: iris 2026-12-19
+published_at: 2026-12-22T14:51:53+09:00
 ---
 ## Satu warna mengubah papan
 

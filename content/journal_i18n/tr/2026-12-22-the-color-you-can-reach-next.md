@@ -1,8 +1,9 @@
 ---
 title: Bugün seçtiğin renk, sonra ulaşacağın renk
 summary: Yayıl’da iki rengi, şimdi aldığın parçalar ve sonra ulaşabileceğin parçalarla karşılaştır. Not ayrıca bir renk seçmenin tüm toprağını o renge çevirdiğini ve sonraki tur aynı rengi yeniden seçemeyeceğini ele alır.
-date: 2026-12-13
+date: 2026-12-22
 copy_review: iris 2026-12-19
+published_at: 2026-12-22T14:51:53+09:00
 ---
 ## Bir renk tahtayı değiştirir
 

@@ -1,8 +1,9 @@
 ---
 title: El color que eliges hoy, el color que alcanzas después
 summary: En Expandir, compara dos colores por los trozos que tomas ahora y los que podrías alcanzar después. También trata de que elegir un color vuelve tu tierra entera de ese color y de que en tu siguiente turno no puedes volver a elegir el mismo.
-date: 2026-12-13
+date: 2026-12-22
 copy_review: iris 2026-12-19
+published_at: 2026-12-22T14:51:53+09:00
 ---
 ## Un color cambia el tablero
 

@@ -1,8 +1,9 @@
 ---
 title: Die Farbe, die du heute wählst, die Farbe, die du danach erreichst
 summary: Bei Ausbreiten vergleichst du zwei Farben an den Stücken, die du jetzt nimmst, und denen, die du danach erreichen könntest. Die Notiz behandelt auch, dass eine gewählte Farbe dein ganzes Land in diese Farbe taucht und dass du in der nächsten Runde dieselbe Farbe nicht erneut wählen kannst.
-date: 2026-12-13
+date: 2026-12-22
 copy_review: iris 2026-12-19
+published_at: 2026-12-22T14:51:53+09:00
 ---
 ## Eine Farbe verändert das Feld
 
