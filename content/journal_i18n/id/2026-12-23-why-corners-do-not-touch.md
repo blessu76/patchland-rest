@@ -1,8 +1,9 @@
 ---
 title: Kenapa petak yang hanya bersentuhan di sudut tidak datang
 summary: Di Sebar, yang dihitung bersentuhan hanya petak yang bertemu lewat sisi. Ini alasan petak yang hanya bersentuhan di sudut tidak ikut dalam satu langkah, dan cara membaca papan serta membuka jalan.
-date: 2026-12-13
+date: 2026-12-23
 copy_review: iris 2026-12-19
+published_at: 2026-12-23T12:07:04+09:00
 ---
 ## Bersentuhan hanya lewat sisi
 

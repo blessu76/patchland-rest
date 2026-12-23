@@ -1,8 +1,9 @@
 ---
 title: Por qué una casilla que solo toca en la esquina no llega
 summary: En Expandir, contar como contacto solo las casillas que se tocan por el lado. Aquí va por qué una casilla que toca solo en la esquina no se une en un turno, y cómo leer el tablero y abrir camino.
-date: 2026-12-13
+date: 2026-12-23
 copy_review: iris 2026-12-19
+published_at: 2026-12-23T12:07:04+09:00
 ---
 ## El contacto es por el lado
 

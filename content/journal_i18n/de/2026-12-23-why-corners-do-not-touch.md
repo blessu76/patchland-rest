@@ -1,8 +1,9 @@
 ---
 title: Warum ein Feld, das nur an der Ecke anstößt, nicht kommt
 summary: Bei Ausbreiten zählen als Berührung nur Felder, die sich an einer Seite treffen. Hier steht, warum ein Feld, das nur an der Ecke anstößt, nicht in einem Zug dazukommt, und wie man das Feld liest und einen Weg öffnet.
-date: 2026-12-13
+date: 2026-12-23
 copy_review: iris 2026-12-19
+published_at: 2026-12-23T12:07:04+09:00
 ---
 ## Berührung zählt nur an der Seite
 

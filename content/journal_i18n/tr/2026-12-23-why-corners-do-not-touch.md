@@ -1,8 +1,9 @@
 ---
 title: Yalnızca köşeden değen kare neden gelmez
 summary: Yayıl’da değme sayılan yalnızca kenardan buluşan karelerdir. Bu yazı, yalnızca köşeden değen bir karenin neden tek hamlede katılmadığını ve tahtanın nasıl okunup yolun nasıl açıldığını anlatır.
-date: 2026-12-13
+date: 2026-12-23
 copy_review: iris 2026-12-19
+published_at: 2026-12-23T12:07:04+09:00
 ---
 ## Değme yalnızca kenardan
 

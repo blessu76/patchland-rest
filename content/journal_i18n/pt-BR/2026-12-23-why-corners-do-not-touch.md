@@ -1,8 +1,9 @@
 ---
 title: Por que uma casa que só encosta no canto não vem
 summary: Em Espalhar, contar como encostado apenas as casas que se tocam pela lateral. Aqui vai por que uma casa que só encosta no canto não entra em um turno, e como ler o tabuleiro e abrir caminho.
-date: 2026-12-13
+date: 2026-12-23
 copy_review: iris 2026-12-19
+published_at: 2026-12-23T12:07:04+09:00
 ---
 ## O encostar é pela lateral
 

@@ -1,8 +1,9 @@
 ---
 title: Pourquoi une case qui ne touche que par le coin ne vient pas
 summary: Dans Propagation, seules les cases qui se touchent par un côté comptent comme un contact. Voici pourquoi une case qui ne touche que par le coin ne rejoint pas en un tour, et comment lire le plateau et ouvrir un chemin.
-date: 2026-12-13
+date: 2026-12-23
 copy_review: iris 2026-12-19
+published_at: 2026-12-23T12:07:04+09:00
 ---
 ## Un contact, c'est par le côté
 

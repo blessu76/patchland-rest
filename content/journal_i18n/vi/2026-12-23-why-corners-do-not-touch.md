@@ -1,8 +1,9 @@
 ---
 title: Vì sao ô chỉ chạm ở góc thì không tới
 summary: Trong Lan Màu, chỉ ô chạm nhau bằng cạnh mới được tính là chạm. Bài này giải thích vì sao ô chỉ chạm ở góc không nhập vào trong một nước, và cách đọc bàn cùng mở đường.
-date: 2026-12-13
+date: 2026-12-23
 copy_review: iris 2026-12-19
+published_at: 2026-12-23T12:07:04+09:00
 ---
 ## Chạm nhau chỉ tính bằng cạnh
 
