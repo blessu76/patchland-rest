@@ -1,8 +1,9 @@
 ---
 title: Où se termine une partie de Propagation
 summary: Cette note explique quand se termine Propagation et qui gagne. Le mode solo et le duel finissent autrement, et connaître la fin change la couleur que vous choisissez près de la ligne médiane.
-date: 2026-12-13
+date: 2026-12-24
 copy_review: iris 2026-12-19
+published_at: 2026-12-24T17:07:17+09:00
 ---
 ## La fin a un endroit fixe
 

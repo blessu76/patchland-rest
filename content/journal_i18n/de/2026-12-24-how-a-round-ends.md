@@ -1,8 +1,9 @@
 ---
 title: Wo eine Runde Ausbreiten endet
 summary: Diese Notiz erklärt, wann Ausbreiten endet und wer gewinnt. Solo und Duell enden unterschiedlich, und wer das Ende kennt, wählt nahe der Mittellinie eine andere Farbe.
-date: 2026-12-13
+date: 2026-12-24
 copy_review: iris 2026-12-19
+published_at: 2026-12-24T17:07:17+09:00
 ---
 ## Das Ende hat einen festen Ort
 

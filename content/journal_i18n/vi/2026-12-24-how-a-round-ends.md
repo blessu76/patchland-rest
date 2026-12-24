@@ -1,8 +1,9 @@
 ---
 title: Một ván Lan Màu kết thúc ở đâu
 summary: Ghi chú này trình bày khi nào Lan Màu kết thúc và ai thắng. Chế độ một người và đấu đôi kết thúc khác nhau, và biết điểm kết thúc sẽ đổi màu bạn chọn gần vạch giữa.
-date: 2026-12-13
+date: 2026-12-24
 copy_review: iris 2026-12-19
+published_at: 2026-12-24T17:07:17+09:00
 ---
 ## Điểm kết thúc có một chỗ cố định
 

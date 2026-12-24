@@ -1,8 +1,9 @@
 ---
 title: Onde termina uma partida de Espalhar
 summary: Esta nota explica quando o Espalhar termina e quem vence. O modo solo e o duelo terminam de formas diferentes, e conhecer o final muda a cor que você escolhe perto da linha do meio.
-date: 2026-12-13
+date: 2026-12-24
 copy_review: iris 2026-12-19
+published_at: 2026-12-24T17:07:17+09:00
 ---
 ## O fim tem um lugar definido
 

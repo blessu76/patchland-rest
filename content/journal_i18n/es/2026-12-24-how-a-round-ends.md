@@ -1,8 +1,9 @@
 ---
 title: Dónde termina una partida de Expandir
 summary: Esta nota explica cuándo termina Expandir y quién gana. El modo en solitario y el duelo acaban de forma distinta, y conocer el final cambia el color que eliges cerca de la línea media.
-date: 2026-12-13
+date: 2026-12-24
 copy_review: iris 2026-12-19
+published_at: 2026-12-24T17:07:17+09:00
 ---
 ## El final tiene un lugar fijo
 

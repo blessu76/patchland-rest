@@ -1,8 +1,9 @@
 ---
 title: Bir Yayıl Turu Nerede Biter
 summary: Bu not, Yayıl'ın ne zaman bittiğini ve kimin kazandığını anlatır. Tek kişilik ve düello farklı biter; sonu bilmek orta çizgi yakınında seçtiğiniz rengi değiştirir.
-date: 2026-12-13
+date: 2026-12-24
 copy_review: iris 2026-12-19
+published_at: 2026-12-24T17:07:17+09:00
 ---
 ## Sonun sabit bir yeri var
 

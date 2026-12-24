@@ -1,8 +1,9 @@
 ---
 title: Di Mana Satu Ronde Sebar Berakhir
 summary: Catatan ini menjelaskan kapan Sebar berakhir dan siapa yang menang. Mode solo dan duel berakhir dengan cara berbeda, dan tahu akhirnya mengubah warna yang kamu pilih di dekat garis tengah.
-date: 2026-12-13
+date: 2026-12-24
 copy_review: iris 2026-12-19
+published_at: 2026-12-24T17:07:17+09:00
 ---
 ## Akhirnya punya tempat tetap
 
