@@ -2,7 +2,7 @@
 title: La nuit qui s'accélère
 summary: Dans Nuit des lucioles, tiens cinq minutes jusqu’à l’aube. Les papillons de nuit apparaissent de plus en plus souvent et les nouveaux venus ont plus de vie.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Une nuit de cinq minutes
 

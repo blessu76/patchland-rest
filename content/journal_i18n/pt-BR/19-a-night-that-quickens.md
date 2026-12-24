@@ -2,7 +2,7 @@
 title: A noite vai ficando mais rápida
 summary: Em Noite dos vaga-lumes, sobreviva cinco minutos até o amanhecer. As mariposas aparecem com mais frequência e as que chegam depois têm mais vida.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Uma noite que dura cinco minutos
 

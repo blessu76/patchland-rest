@@ -2,7 +2,7 @@
 title: 夜越走越快的原因
 summary: 在螢火蟲之夜撐過五分鐘，天就亮了。夜越深，飛蛾出現的間隔越短，新出現的飛蛾也有更多生命值。
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## 持續五分鐘的夜
 

@@ -2,7 +2,7 @@
 title: Duvarın büyümeye başladığı an
 summary: Çitle Çevir’de duvar ilk dokunduğun kareden iki yöne uzanır. Bir taraf tamamlandığında diğeri hâlâ tehlikede olabilir.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## İlk dokunduğun kare
 

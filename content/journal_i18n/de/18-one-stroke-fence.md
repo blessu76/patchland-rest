@@ -2,7 +2,7 @@
 title: Der Moment, in dem eine Wand wächst
 summary: In Einzäunen wächst die Wand vom ersten berührten Feld aus in zwei Richtungen. Eine Seite kann schon fest sein, während die andere noch gefährdet ist.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Das erste berührte Feld
 

@@ -2,7 +2,7 @@
 title: Gece gittikçe hızlanıyor
 summary: Ateş Böceği Gecesi’nde beş dakika dayanırsan şafak söker. Güveler giderek daha sık ortaya çıkar ve yeni gelenlerin canı daha yüksek olur.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Beş dakika süren bir gece
 

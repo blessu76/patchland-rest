@@ -2,7 +2,7 @@
 title: 牆開始長的那一刻
 summary: 在圍欄圈地裡，牆會從最先按下的格子往兩邊延伸。一邊已經築好，另一邊可能還有危險。
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## 從最先按下的格子開始
 
