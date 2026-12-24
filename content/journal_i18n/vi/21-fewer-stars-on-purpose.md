@@ -2,7 +2,7 @@
 title: Để dành ngôi sao thứ ba cho lần sau
 summary: Sau hai lần thua ở cùng một vùng, lãnh chúa có thể đề nghị nhẹ tay. Bạn có thể nhận lời rồi quay lại giành ngôi sao thứ ba sau.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Sau hai lần thua
 

@@ -2,7 +2,7 @@
 title: Một nước đi trả lời điều gì
 summary: Bạn nghe thấy gì khi chọn màu trong Lan Màu? Hãy để ý vệt mực khi bạn có thêm ô và những nút cho biết bạn có thể chọn màu nào.
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Âm thanh của một nước đi
 

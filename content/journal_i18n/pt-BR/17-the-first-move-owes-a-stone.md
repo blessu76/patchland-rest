@@ -2,7 +2,7 @@
 title: De quantas pedras de vantagem precisa quem começa?
 summary: No Hex Flip, o komi padrão é de duas pedras. Por que uma ou duas pedras de vantagem não bastam para quem começa? E se a contagem for igual?
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Quem coloca a última pedra?
 

@@ -2,7 +2,7 @@
 title: ¿Cuántas piedras de ventaja necesita quien empieza?
 summary: En Hex Voltear, el komi predeterminado es de dos piedras. ¿Por qué no basta con llevar una o dos de ventaja y qué pasa si ambos terminan con las mismas piedras?
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## ¿Quién coloca la última piedra?
 

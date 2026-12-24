@@ -2,7 +2,7 @@
 title: Combien de pierres d’avance faut-il à la personne qui commence ?
 summary: Dans Hex Flip, le komi par défaut est de deux pierres. Pourquoi une ou deux pierres d’avance ne suffisent-elles pas, et que se passe-t-il en cas d’égalité ?
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Qui pose la dernière pierre ?
 

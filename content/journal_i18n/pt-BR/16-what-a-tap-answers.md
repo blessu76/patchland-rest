@@ -2,7 +2,7 @@
 title: O que uma jogada responde
 summary: O que você ouve ao escolher uma cor em Espalhar? Observe a tinta ao ganhar casas e os botões que mostram as cores disponíveis.
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## O som de uma jogada
 

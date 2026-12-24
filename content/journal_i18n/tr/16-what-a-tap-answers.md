@@ -2,7 +2,7 @@
 title: Bir hamlenin sana verdiği cevap
 summary: Yayıl’da bir renk seçtiğinde ne duyarsın? Yeni kareler kazandığında yayılan mürekkebe ve seçebileceğin renkleri gösteren düğmelere bak.
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Bir hamlenin sesi
 

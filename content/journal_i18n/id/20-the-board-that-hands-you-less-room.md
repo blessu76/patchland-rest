@@ -2,7 +2,7 @@
 title: Saat ruang di papan makin sempit
 summary: Di Pagari, tiap tahap menambah satu pengembara lagi, dan mereka jadi sedikit lebih cepat. Catatan ini soal kenapa ruang untuk meletakkan tembok makin sempit saat tahap naik, dan bagaimana sel kosong tetap terisi.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Satu tambahan di tiap tahap
 

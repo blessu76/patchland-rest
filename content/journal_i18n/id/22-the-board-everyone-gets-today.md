@@ -2,7 +2,7 @@
 title: Papan yang sama untuk semua hari ini
 summary: Di Petak Harian, semua pemain dengan tanggal lokal yang sama mendapat papan yang sama. Jika langkahmu habis, kamu bisa mencoba lagi untuk melanjutkan rentetan kemenangan.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Tanggal menetapkan papan
 

@@ -2,7 +2,7 @@
 title: Quando o tabuleiro te dá menos espaço
 summary: Em Cercar, cada fase acrescenta mais um errante, e eles ficam um pouco mais rápidos. Esta nota fala de por que o espaço para colocar muros encolhe conforme as fases sobem, e de como as células vazias ainda são preenchidas.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Um errante a mais por fase
 

@@ -2,7 +2,7 @@
 title: Wenn das Feld dir weniger Raum lässt
 summary: Bei Einzäunen kommt in jeder Stufe ein Treiber mehr hinzu, und sie werden ein wenig schneller. Diese Notiz handelt davon, warum der Raum zum Setzen von Wänden mit steigenden Stufen schrumpft und wie die leeren Zellen trotzdem gefüllt werden.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Ein Treiber mehr pro Stufe
 

@@ -2,7 +2,7 @@
 title: Tahta sana daha az yer bıraktığında
 summary: Çitle Çevir'de her aşama bir gezgin daha ekler ve biraz daha hızlanırlar. Bu not, aşamalar yükseldikçe duvar koyacak yerin neden daraldığını ve boş hücrelerin yine nasıl doldurulduğunu anlatır.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Her aşamada bir gezgin daha
 

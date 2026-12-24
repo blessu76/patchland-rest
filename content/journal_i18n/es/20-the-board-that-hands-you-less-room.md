@@ -2,7 +2,7 @@
 title: Cuando el tablero te deja menos sitio
 summary: En Cercar, cada fase añade un errante más, y se vuelven un poco más rápidos. Esta nota trata de por qué el sitio para poner muros se estrecha según suben las fases, y de cómo se llenan igual las celdas vacías.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Un errante más en cada fase
 

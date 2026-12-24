@@ -2,7 +2,7 @@
 title: El tablero que todos reciben hoy
 summary: En Parcela del Día, todos los que tienen la misma fecha local reciben el mismo tablero. Si te quedas sin movimientos, puedes volver a intentarlo y mantener la racha.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## La fecha fija el tablero
 

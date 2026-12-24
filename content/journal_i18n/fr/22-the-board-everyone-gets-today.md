@@ -2,7 +2,7 @@
 title: Le plateau que tout le monde reçoit aujourd'hui
 summary: Dans Daily Patch, une même date locale donne à tout le monde le même plateau. Si vous épuisez vos coups, vous pouvez réessayer pour poursuivre votre série.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## La date fixe le plateau
 

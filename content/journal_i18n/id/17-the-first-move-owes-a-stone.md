@@ -2,7 +2,7 @@
 title: Berapa batu selisih yang dibutuhkan pemain pertama?
 summary: Di Hex Flip, nilai bawaan komi adalah dua batu. Mengapa keunggulan satu atau dua batu belum cukup, dan bagaimana jika jumlah batunya sama?
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Siapa yang menaruh batu terakhir?
 

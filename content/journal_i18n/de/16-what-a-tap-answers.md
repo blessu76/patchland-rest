@@ -2,7 +2,7 @@
 title: Was ein Zug dir antwortet
 summary: Was hörst du, wenn du in Ausbreiten eine Farbe wählst? Achte auf die Tinte bei neuen Feldern und auf die Tasten für deinen nächsten Zug.
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Der Klang eines Zugs
 

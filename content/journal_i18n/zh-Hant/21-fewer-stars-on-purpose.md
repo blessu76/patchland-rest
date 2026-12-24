@@ -2,7 +2,7 @@
 title: 第三顆星，留到下次
 summary: 在同一個地區輸了兩次，領主可能會問你要不要手下留情。這次先接受，之後還能再挑戰三顆星。
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## 輸了兩次之後
 

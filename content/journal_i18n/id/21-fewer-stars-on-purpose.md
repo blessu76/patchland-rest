@@ -2,7 +2,7 @@
 title: Bintang ketiga bisa menunggu
 summary: Setelah dua kali kalah di wilayah yang sama, penguasa wilayah itu mungkin menawarkan bantuan. Kamu bisa menerimanya sekarang dan kembali nanti untuk meraih bintang ketiga.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Setelah dua kali kalah
 

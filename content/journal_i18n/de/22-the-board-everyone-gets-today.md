@@ -2,7 +2,7 @@
 title: Das Brett, das heute alle bekommen
 summary: Bei Daily Patch bekommen alle mit demselben lokalen Datum dasselbe Brett. Gehen dir die Züge aus, kannst du es noch einmal versuchen und deine Serie fortsetzen.
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Das Datum legt das Brett fest
 

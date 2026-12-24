@@ -2,7 +2,7 @@
 title: İlk oynayan kaç taş önde olmalı?
 summary: Altıgen Çevir’de varsayılan komi iki taştır. İlk oynayana bir ya da iki taşlık fark neden yetmez? Taş sayıları eşitse ne olur?
 date: 2026-12-19
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## Son taşı kim koyar?
 

@@ -2,7 +2,7 @@
 title: 今天大家玩的都是同一盤
 summary: 「每日紙片」裡，只要當地日期相同，大家的盤面就一樣。用完步數還能再試，接著累積連續紀錄。
 date: 2026-12-22
-copy_review: pending
+copy_review: iris 2026-12-25
 ---
 ## 日期決定盤面
 
