@@ -1,8 +1,9 @@
 ---
 title: Lo que una jugada te responde
 summary: ¿Qué oyes al elegir un color en Expandir? Fíjate en la tinta al ganar casillas y en los botones que muestran qué colores puedes elegir.
-date: 2026-12-19
+date: 2026-12-25
 copy_review: iris 2026-12-25
+published_at: 2026-12-25T13:22:31+09:00
 ---
 ## El sonido de una jugada
 

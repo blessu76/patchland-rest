@@ -1,8 +1,9 @@
 ---
 title: Ce qu'un coup te répond
 summary: Quel son entends-tu quand tu choisis une couleur dans Propagation ? Observe l’encre quand tu gagnes des cases et les boutons qui indiquent les couleurs disponibles.
-date: 2026-12-19
+date: 2026-12-25
 copy_review: iris 2026-12-25
+published_at: 2026-12-25T13:22:31+09:00
 ---
 ## Le son d’un coup
 

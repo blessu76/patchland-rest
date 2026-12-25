@@ -1,8 +1,9 @@
 ---
 title: Apa yang dijawab satu langkah
 summary: Apa yang terdengar saat kamu memilih warna di Sebar? Perhatikan percikan tinta saat mendapat petak baru dan tombol yang menunjukkan pilihan warna berikutnya.
-date: 2026-12-19
+date: 2026-12-25
 copy_review: iris 2026-12-25
+published_at: 2026-12-25T13:22:31+09:00
 ---
 ## Bunyi satu langkah
 
