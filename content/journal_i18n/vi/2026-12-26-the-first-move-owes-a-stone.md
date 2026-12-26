@@ -1,8 +1,9 @@
 ---
 title: Bên đi trước cần hơn bao nhiêu quân để thắng?
 summary: Trong Hex Flip, mức komi mặc định là hai quân. Vì sao bên đi trước hơn một hoặc hai quân vẫn chưa đủ thắng? Nếu hai bên bằng quân thì sao?
-date: 2026-12-19
+date: 2026-12-26
 copy_review: iris 2026-12-25
+published_at: 2026-12-26T16:07:47+09:00
 ---
 ## Ai đặt quân cuối cùng?
 

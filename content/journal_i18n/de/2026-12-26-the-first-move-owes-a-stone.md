@@ -1,8 +1,9 @@
 ---
 title: Wie viele Steine Vorsprung braucht der Startspieler?
 summary: Bei Hex Flip beträgt das Komi standardmäßig zwei Steine. Warum reichen ein oder zwei Steine Vorsprung nicht aus, und was passiert bei Gleichstand?
-date: 2026-12-19
+date: 2026-12-26
 copy_review: iris 2026-12-25
+published_at: 2026-12-26T16:07:47+09:00
 ---
 ## Wer setzt den letzten Stein?
 
