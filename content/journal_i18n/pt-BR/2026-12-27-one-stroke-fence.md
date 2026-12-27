@@ -1,8 +1,9 @@
 ---
 title: O momento em que um muro cresce
 summary: Em Cercar, o muro cresce nos dois sentidos a partir da primeira casa que você toca. Um lado pode ficar pronto enquanto o outro ainda corre perigo.
-date: 2026-12-22
+date: 2026-12-27
 copy_review: iris 2026-12-25
+published_at: 2026-12-27T13:07:56+09:00
 ---
 ## A primeira casa que você toca
 

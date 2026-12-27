@@ -1,8 +1,9 @@
 ---
 title: Khoảnh khắc bức tường mọc lên
 summary: Trong Rào Đất, tường mọc về hai phía từ ô bạn chạm đầu tiên. Một phía có thể đã vững trong khi phía kia vẫn gặp nguy hiểm.
-date: 2026-12-22
+date: 2026-12-27
 copy_review: iris 2026-12-25
+published_at: 2026-12-27T13:07:56+09:00
 ---
 ## Ô đầu tiên bạn chạm vào
 

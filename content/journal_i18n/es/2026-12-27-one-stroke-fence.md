@@ -1,8 +1,9 @@
 ---
 title: El momento en que crece un muro
 summary: En Cercar, el muro crece en dos sentidos desde la primera celda que tocas. Un lado puede quedar firme mientras el otro sigue en peligro.
-date: 2026-12-22
+date: 2026-12-27
 copy_review: iris 2026-12-25
+published_at: 2026-12-27T13:07:56+09:00
 ---
 ## La primera celda que tocas
 

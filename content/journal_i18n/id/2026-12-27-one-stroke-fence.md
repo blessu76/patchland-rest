@@ -1,8 +1,9 @@
 ---
 title: Saat tembok mulai tumbuh
 summary: Di Pagari, tembok memanjang ke dua arah dari petak yang pertama kamu sentuh. Satu sisi bisa sudah kokoh saat sisi lainnya masih rentan.
-date: 2026-12-22
+date: 2026-12-27
 copy_review: iris 2026-12-25
+published_at: 2026-12-27T13:07:56+09:00
 ---
 ## Petak pertama yang kamu sentuh
 

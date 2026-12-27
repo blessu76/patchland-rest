@@ -1,8 +1,9 @@
 ---
 title: L'instant où un mur pousse
 summary: Dans Enclos, le mur s’étend des deux côtés à partir de la première case touchée. Un côté peut déjà être solide alors que l’autre reste vulnérable.
-date: 2026-12-22
+date: 2026-12-27
 copy_review: iris 2026-12-25
+published_at: 2026-12-27T13:07:56+09:00
 ---
 ## La première case touchée
 
