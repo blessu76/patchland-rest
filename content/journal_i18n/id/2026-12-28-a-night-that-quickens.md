@@ -1,8 +1,9 @@
 ---
 title: Malam yang makin cepat
 summary: Di Malam Kunang-kunang, bertahanlah selama lima menit sampai fajar. Ngengat makin sering muncul dan ngengat baru punya lebih banyak HP.
-date: 2026-12-22
+date: 2026-12-28
 copy_review: iris 2026-12-25
+published_at: 2026-12-28T12:23:07+09:00
 ---
 ## Malam yang berlangsung lima menit
 

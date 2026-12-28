@@ -1,8 +1,9 @@
 ---
 title: Đêm càng về sau càng nhanh
 summary: Trong Đêm đom đóm, hãy sống sót năm phút đến bình minh. Bướm đêm xuất hiện ngày càng thường xuyên và những con mới xuất hiện có nhiều máu hơn.
-date: 2026-12-22
+date: 2026-12-28
 copy_review: iris 2026-12-25
+published_at: 2026-12-28T12:23:07+09:00
 ---
 ## Đêm kéo dài năm phút
 

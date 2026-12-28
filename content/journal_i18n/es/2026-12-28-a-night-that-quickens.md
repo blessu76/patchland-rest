@@ -1,8 +1,9 @@
 ---
 title: La noche se acelera
 summary: En Noche de luciérnagas, resiste cinco minutos hasta el amanecer. Las polillas aparecen cada vez más a menudo y las nuevas tienen más vida.
-date: 2026-12-22
+date: 2026-12-28
 copy_review: iris 2026-12-25
+published_at: 2026-12-28T12:23:07+09:00
 ---
 ## Una noche que dura cinco minutos
 

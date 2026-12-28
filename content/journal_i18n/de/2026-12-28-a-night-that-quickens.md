@@ -1,8 +1,9 @@
 ---
 title: Die Nacht wird schneller
 summary: In Glühwürmchen-Nacht musst du fünf Minuten bis zum Morgengrauen durchhalten. Die Motten erscheinen immer häufiger und neu auftauchende Motten haben mehr Lebenspunkte.
-date: 2026-12-22
+date: 2026-12-28
 copy_review: iris 2026-12-25
+published_at: 2026-12-28T12:23:07+09:00
 ---
 ## Eine Nacht, die fünf Minuten dauert
 
