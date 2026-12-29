@@ -1,8 +1,9 @@
 ---
 title: Quand le plateau te laisse moins de place
 summary: Dans Enclos, chaque étape ajoute un rôdeur de plus, et ils deviennent un peu plus rapides. Cette note parle de la raison pour laquelle la place pour poser des murs se resserre à mesure que les étapes montent, et de la façon dont les cases vides se remplissent malgré tout.
-date: 2026-12-22
+date: 2026-12-29
 copy_review: iris 2026-12-25
+published_at: 2026-12-29T15:23:21+09:00
 ---
 ## Un rôdeur de plus par étape
 

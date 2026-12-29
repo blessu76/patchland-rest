@@ -1,8 +1,9 @@
 ---
 title: Khi bàn cờ ngày càng chật
 summary: Trong Rào Đất, mỗi màn thêm một kẻ lang thang, và chúng nhanh hơn một chút. Ghi chú này nói về vì sao chỗ đặt tường hẹp dần khi màn lên cao, và làm sao các ô trống vẫn được lấp.
-date: 2026-12-22
+date: 2026-12-29
 copy_review: iris 2026-12-25
+published_at: 2026-12-29T15:23:21+09:00
 ---
 ## Mỗi màn thêm một kẻ
 
