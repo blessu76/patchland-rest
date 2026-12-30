@@ -1,8 +1,9 @@
 ---
 title: Üçüncü yıldız bekleyebilir
 summary: Aynı bölgede iki yenilgiden sonra bölgenin beyi sana yardım teklif edebilir. Şimdi kabul edip üçüncü yıldızı almak için daha sonra dönebilirsin.
-date: 2026-12-22
+date: 2026-12-30
 copy_review: iris 2026-12-25
+published_at: 2026-12-30T14:38:33+09:00
 ---
 ## İki yenilgiden sonra
 

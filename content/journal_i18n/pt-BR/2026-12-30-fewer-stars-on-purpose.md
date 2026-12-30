@@ -1,8 +1,9 @@
 ---
 title: A terceira estrela pode esperar
 summary: Depois de duas derrotas na mesma região, o senhor pode oferecer uma partida mais fácil. Você pode aceitar agora e voltar depois para buscar a terceira estrela.
-date: 2026-12-22
+date: 2026-12-30
 copy_review: iris 2026-12-25
+published_at: 2026-12-30T14:38:33+09:00
 ---
 ## Depois de duas derrotas
 

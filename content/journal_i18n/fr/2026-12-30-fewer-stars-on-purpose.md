@@ -1,8 +1,9 @@
 ---
 title: La troisième étoile peut attendre
 summary: Après deux défaites dans la même région, le seigneur peut vous proposer une partie plus facile. Vous pourrez revenir chercher la troisième étoile plus tard.
-date: 2026-12-22
+date: 2026-12-30
 copy_review: iris 2026-12-25
+published_at: 2026-12-30T14:38:33+09:00
 ---
 ## Après deux défaites
 

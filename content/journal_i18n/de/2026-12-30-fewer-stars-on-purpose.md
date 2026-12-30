@@ -1,8 +1,9 @@
 ---
 title: Der dritte Stern kann warten
 summary: Nach zwei Niederlagen in derselben Region bietet der Fürst manchmal eine leichtere Partie an. Den dritten Stern kannst du später noch holen.
-date: 2026-12-22
+date: 2026-12-30
 copy_review: iris 2026-12-25
+published_at: 2026-12-30T14:38:33+09:00
 ---
 ## Nach zwei Niederlagen
 
