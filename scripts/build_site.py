@@ -30,7 +30,7 @@ ASSET_V = "20261116a"  # bump when assets/patchland.css changes
 OG_IMAGE = "assets/og.png"  # the shared OG/Twitter card, 1200x630 (see tests/test_build_site.py)
 OG_IMAGE_W = 1200
 OG_IMAGE_H = 630
-OG_ALT = "Patchland — the app icon on a paper-coloured card"
+OG_ALT = "Patchland — the app icon on a paper-coloured card"  # English og:image:alt; every language keeps its own in content/i18n/<lang>.json (key og_alt)
 GEO_CONFIG = "geo.json"  # the single place for the host and the robots policy (site robots.txt is generated from it)
 SITE_UPDATED = "2026-11-05"  # "Last updated" of home / 404 and sitemap lastmod: bump by hand when their text changes
 OPERATOR = "Davy Kim (ipe Studio)"
@@ -50,7 +50,7 @@ JS_URL = "/assets/" + langswitch.JS.name + "?v=" + langswitch.asset_version()
 GAMES = ("trace", "spread", "place", "hockey", "daily")
 KEYS = (
     "nav_home nav_support nav_privacy nav_terms skip lang_label aria_main aria_footer status_badge ai_note ai_orig updated_label footer_line "
-    "nav_journal journal_title journal_desc journal_en_note home_title home_desc hero_h1 hero_p hero_note games_h games_p more_games feat_h feat1 feat2 feat3 feat4 feat5 feat6 cta_h cta_p nf_h nf_p"
+    "nav_journal journal_title journal_desc journal_en_note home_title home_desc hero_h1 hero_p hero_note games_h games_p more_games feat_h feat1 feat2 feat3 feat4 feat5 feat6 cta_h cta_p nf_h nf_p og_alt"
 ).split() + ["g_%s%s" % (g, s) for g in GAMES for s in ("", "_p")]
 FORBIDDEN = ("/Users/", "ipe-harness", "ipe-room", "claude.ai/", "AuthKey_", "api_key", "sk-ant", ".env", "[미정]")
 EMOJI = re.compile("[\U0001F000-\U0001FAFF☀-➿️‍]")
@@ -113,14 +113,14 @@ _OG_IMAGE_V = None
 
 
 def og_image_url():
-    """Absolute https address of assets/og.png, with a cache-busting ?v= (the file's content hash, else ASSET_V)."""
+    """Absolute https address of assets/og.png, with a cache-busting ?v= (the file's content hash)."""
     global _OG_IMAGE_V
     if _OG_IMAGE_V is None:
         f = HERE / OG_IMAGE
         try:
             _OG_IMAGE_V = hashlib.sha256(f.read_bytes()).hexdigest()[:12]
         except OSError:
-            _OG_IMAGE_V = ASSET_V
+            raise SystemExit("missing OG/Twitter card %s (needed for og:image on every page — commit the file)" % (HERE / OG_IMAGE))
     return url("/" + OG_IMAGE) + "?v=" + _OG_IMAGE_V
 
 
@@ -322,7 +322,7 @@ def render(ctx, lang, *, path, title, desc, body, alt, updated, nav="", noindex=
                  '<meta property="og:image" content="%s">' % esc(og_image_url()),
                  '<meta property="og:image:width" content="%d">' % OG_IMAGE_W,
                  '<meta property="og:image:height" content="%d">' % OG_IMAGE_H,
-                 '<meta property="og:image:alt" content="%s">' % esc(OG_ALT),
+                 '<meta property="og:image:alt" content="%s">' % esc(t("og_alt")),
                  '<meta name="twitter:card" content="summary_large_image">',
                  '<meta name="twitter:title" content="%s">' % esc(title),
                  '<meta name="twitter:description" content="%s">' % esc(desc),
@@ -462,11 +462,14 @@ def sitemap(ctx):
 
 
 def geo_config():
-    """The site's geo.json (host + robots policy), read from the repo root or built from defaults."""
+    """The site's geo.json (host + robots policy), read and validated from the repo root.
+
+    geo.json is hand-edited configuration (the one place for the host and the robots policy), not a
+    default-filled artifact: a missing file is a build error, not a reason to invent defaults."""
     f = HERE / GEO_CONFIG
-    if f.is_file():
-        return json.loads(f.read_text(encoding="utf-8"))
-    return geo.default_config(SITE.split("//", 1)[1])
+    if not f.is_file():
+        raise SystemExit("missing %s (the site host and robots policy live there — commit the file)" % (HERE / GEO_CONFIG))
+    return geo.load(f)
 
 
 def robots(cfg):

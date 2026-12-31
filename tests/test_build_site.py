@@ -2,6 +2,7 @@ import html as html_module
 import json
 import re
 import shutil
+import struct
 import sys
 import tempfile
 import unittest
@@ -47,6 +48,14 @@ def expected_locs(root):
                     langs.append(lang)
         paths += [bs.path_article(lang, slug) for lang in langs]
     return sorted(bs.url(p) for p in paths)
+
+
+def png_size(path):
+    """(width, height) read straight from a PNG's IHDR chunk — no third-party image library."""
+    data = Path(path).read_bytes()
+    assert data[:8] == b"\x89PNG\r\n\x1a\n", "not a PNG: %s" % path
+    assert data[12:16] == b"IHDR", "PNG has no IHDR: %s" % path
+    return struct.unpack(">II", data[16:24])
 
 
 def jsonld_nodes(page_html):
@@ -383,15 +392,66 @@ class GeoTest(unittest.TestCase):
         self.assertTrue(probs, "a robots.txt that differs from geo.json must fail check_robots")
         self.assertTrue(any("여분" in p or "없음" in p for p in probs), probs)
 
+    def test_robots_allow_everything_and_block_nothing(self):
+        # This public site is fully crawlable: robots.txt says Allow: / and never Disallow: /.
+        text = self.files["robots.txt"]
+        self.assertIn("Allow: /\n", text)
+        for line in text.splitlines():
+            self.assertNotRegex(line, r"^Disallow:\s*/\s*$", "robots.txt must not block the whole site")
+        self.assertFalse(geo.is_blocked_host(self.cfg["host"]), self.cfg["host"])
+
+    def test_og_image_file_is_the_declared_size(self):
+        # The committed card must really be OG_IMAGE_W x OG_IMAGE_H pixels; the HTML promises those numbers.
+        w, h = png_size(ROOT / bs.OG_IMAGE)
+        self.assertEqual((w, h), (bs.OG_IMAGE_W, bs.OG_IMAGE_H))
+
+    def test_missing_og_image_fails_the_build(self):
+        # og_image_url() must not fall back silently when assets/og.png is gone: that is a build error.
+        root = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, root, True)
+        old_here, bs.HERE = bs.HERE, root
+        bs._OG_IMAGE_V = None
+        self.addCleanup(setattr, bs, "_OG_IMAGE_V", None)
+        self.addCleanup(setattr, bs, "HERE", old_here)
+        with self.assertRaises(SystemExit):
+            bs.og_image_url()
+
+    def test_missing_geo_json_fails_the_build(self):
+        # geo.json is hand-edited config, not a default-filled artifact: the build must stop, not invent one.
+        root = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, root, True)
+        old_here, bs.HERE = bs.HERE, root
+        self.addCleanup(setattr, bs, "HERE", old_here)
+        with self.assertRaises(SystemExit):
+            bs.geo_config()
+
+    def test_og_image_alt_is_localised(self):
+        # Every indexable page carries its own language's og:image:alt (never the English constant on other languages).
+        self.assertEqual(bs.OG_ALT, self.ctx.i18n["en"]["og_alt"])
+        seen = set()
+        for lang in bs.languages.SUPPORTED:
+            page = self.files["index.html" if lang == "en" else lang + "/index.html"]
+            alt = self.ctx.i18n[lang]["og_alt"]
+            self.assertIn('<meta property="og:image:alt" content="%s">' % html_module.escape(alt, quote=True), page, lang)
+            seen.add(alt)
+        self.assertEqual(len(seen), len(bs.languages.SUPPORTED), "each language needs a distinct og:image:alt")
+
     def test_every_page_carries_the_og_and_twitter_card(self):
         # og:image (the shared card, 1200x630) plus twitter:card must be on every indexable page; geocheck agrees.
         # Retired-language redirect stubs are noindex (and geocheck skips http-equiv=refresh pages), so they are exempt.
         self.assertIn("assets/og.png", bs.OG_IMAGE)
         host = self.cfg["host"]
+        # Exactly one of each card tag per indexable page — a duplicate would make social crawlers guess.
+        tags = ('<meta property="og:image" ', '<meta property="og:image:width" ',
+                '<meta property="og:image:height" ', '<meta property="og:image:alt" ',
+                '<meta name="twitter:card" ', '<meta name="twitter:title" ',
+                '<meta name="twitter:description" ', '<meta name="twitter:image" ')
         checked = 0
         for f, text in self.files.items():
             if not f.endswith(".html") or f == "404.html" or "noindex" in text:
                 continue
+            for tag in tags:
+                self.assertEqual(text.count(tag), 1, "%s: %s must appear exactly once" % (f, tag))
             self.assertIn('<meta property="og:image" content="%s' % bs.url("/" + bs.OG_IMAGE), text, f)
             self.assertIn('<meta property="og:image:width" content="%d">' % bs.OG_IMAGE_W, text, f)
             self.assertIn('<meta property="og:image:height" content="%d">' % bs.OG_IMAGE_H, text, f)

@@ -10,7 +10,8 @@ echo "== 3/5 build is up to date"
 tmp="$(mktemp -d)"; trap 'rm -rf "$tmp"' EXIT
 rsync -a --exclude='.git' ./ "$tmp/"
 python3 scripts/build_site.py --root "$tmp" >/dev/null
-# geo.json is a generated file too: the committed one must equal what the build writes from the same sources.
+# geo.json is hand-edited configuration (the host + robots policy), not a generated file — the build must
+# echo it back unchanged, so the committed file must equal what the build writes from the same source.
 for f in index.html 404.html sitemap.xml robots.txt llms.txt geo.json assets/ipe-lang.js; do
   cmp -s "$f" "$tmp/$f" || { echo "$f is stale — run: python3 scripts/build_site.py"; exit 1; }
 done
