@@ -1,8 +1,9 @@
 ---
 title: Cùng một bàn cờ cho mọi người hôm nay
 summary: Trong Mảnh Ghép Ngày, mọi người có cùng ngày địa phương đều nhận cùng một bàn cờ. Nếu hết lượt, bạn có thể thử lại để giữ chuỗi ngày thắng.
-date: 2026-12-22
+date: 2026-12-31
 copy_review: iris 2026-12-25
+published_at: 2026-12-31T17:23:47+09:00
 ---
 ## Ngày quyết định bàn cờ
 

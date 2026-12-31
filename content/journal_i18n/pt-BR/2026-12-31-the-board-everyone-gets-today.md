@@ -1,8 +1,9 @@
 ---
 title: O tabuleiro que todos recebem hoje
 summary: No Retalho do Dia, quem está na mesma data local recebe o mesmo tabuleiro. Se acabarem as jogadas, você pode tentar de novo e manter a sequência.
-date: 2026-12-22
+date: 2026-12-31
 copy_review: iris 2026-12-25
+published_at: 2026-12-31T17:23:47+09:00
 ---
 ## A data fixa o tabuleiro
 

@@ -1,8 +1,9 @@
 ---
 title: Bugün Herkesin Aldığı Tahta
 summary: Günlük Parça’da yerel tarih aynıysa herkes aynı tahtayı alır. Hamlelerin tükenirse tekrar deneyerek serini sürdürebilirsin.
-date: 2026-12-22
+date: 2026-12-31
 copy_review: iris 2026-12-25
+published_at: 2026-12-31T17:23:47+09:00
 ---
 ## Tahtayı tarih belirler
 
