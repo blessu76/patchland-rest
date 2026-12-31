@@ -14,6 +14,7 @@ Each article is built as /journal/<slug>/ (ko: /ko/journal/<slug>/). Retired lan
 import argparse
 import datetime as dt
 import html
+import hashlib
 import json
 import re
 import shutil
@@ -22,10 +23,15 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(HERE / "vendor"))
-from ipe_web_kit import journal, languages, langswitch, redirects, seo  # noqa: E402
+from ipe_web_kit import geo, journal, languages, langswitch, redirects, seo  # noqa: E402
 
 SITE = "https://patchland.ipe.rest"
 ASSET_V = "20261116a"  # bump when assets/patchland.css changes
+OG_IMAGE = "assets/og.png"  # the shared OG/Twitter card, 1200x630 (see tests/test_build_site.py)
+OG_IMAGE_W = 1200
+OG_IMAGE_H = 630
+OG_ALT = "Patchland — the app icon on a paper-coloured card"
+GEO_CONFIG = "geo.json"  # the single place for the host and the robots policy (site robots.txt is generated from it)
 SITE_UPDATED = "2026-11-05"  # "Last updated" of home / 404 and sitemap lastmod: bump by hand when their text changes
 OPERATOR = "Davy Kim (ipe Studio)"
 EMAIL = "ipe.haven@gmail.com"
@@ -101,6 +107,21 @@ def path_article(lang, slug):
 
 def url(path):
     return SITE + path
+
+
+_OG_IMAGE_V = None
+
+
+def og_image_url():
+    """Absolute https address of assets/og.png, with a cache-busting ?v= (the file's content hash, else ASSET_V)."""
+    global _OG_IMAGE_V
+    if _OG_IMAGE_V is None:
+        f = HERE / OG_IMAGE
+        try:
+            _OG_IMAGE_V = hashlib.sha256(f.read_bytes()).hexdigest()[:12]
+        except OSError:
+            _OG_IMAGE_V = ASSET_V
+    return url("/" + OG_IMAGE) + "?v=" + _OG_IMAGE_V
 
 
 def parse_front(text):
@@ -297,7 +318,15 @@ def render(ctx, lang, *, path, title, desc, body, alt, updated, nav="", noindex=
         head.append(seo.alternate_links([(languages.hreflang(l), url(p)) for l, p in alt.items()], x_default=url(alt["en"])))
         head += ['<meta property="og:type" content="website">', '<meta property="og:site_name" content="Patchland">',
                  '<meta property="og:title" content="%s">' % esc(title), '<meta property="og:description" content="%s">' % esc(desc),
-                 '<meta property="og:url" content="%s">' % esc(url(path)), '<meta property="og:locale" content="%s">' % og_loc]
+                 '<meta property="og:url" content="%s">' % esc(url(path)), '<meta property="og:locale" content="%s">' % og_loc,
+                 '<meta property="og:image" content="%s">' % esc(og_image_url()),
+                 '<meta property="og:image:width" content="%d">' % OG_IMAGE_W,
+                 '<meta property="og:image:height" content="%d">' % OG_IMAGE_H,
+                 '<meta property="og:image:alt" content="%s">' % esc(OG_ALT),
+                 '<meta name="twitter:card" content="summary_large_image">',
+                 '<meta name="twitter:title" content="%s">' % esc(title),
+                 '<meta name="twitter:description" content="%s">' % esc(desc),
+                 '<meta name="twitter:image" content="%s">' % esc(og_image_url())]
     head += ['<meta name="color-scheme" content="light dark">', '<meta name="theme-color" content="#F6F1E7">',
              '<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">',
              '<link rel="stylesheet" href="/assets/patchland.css?v=%s">' % ASSET_V]
@@ -432,8 +461,17 @@ def sitemap(ctx):
     return "\n".join(rows) + "\n"
 
 
-def robots():
-    return "# %s\nUser-agent: *\nAllow: /\n\nSitemap: %s/sitemap.xml\n" % (GEN_MARK, SITE)
+def geo_config():
+    """The site's geo.json (host + robots policy), read from the repo root or built from defaults."""
+    f = HERE / GEO_CONFIG
+    if f.is_file():
+        return json.loads(f.read_text(encoding="utf-8"))
+    return geo.default_config(SITE.split("//", 1)[1])
+
+
+def robots(cfg):
+    # Byte-for-byte geo.render_robots(cfg): geocheck's geo.check_robots compares exactly, so no header line here.
+    return geo.render_robots(cfg)
 
 
 def llms(ctx):
@@ -455,7 +493,9 @@ def has_page(ctx, lang, rest):
 
 
 def build_all(ctx):
-    files = {"404.html": build_404(ctx), "sitemap.xml": sitemap(ctx), "robots.txt": robots(), "llms.txt": llms(ctx),
+    cfg = geo_config()
+    files = {"404.html": build_404(ctx), "sitemap.xml": sitemap(ctx), "robots.txt": robots(cfg), "llms.txt": llms(ctx),
+             GEO_CONFIG: json.dumps(cfg, ensure_ascii=False, indent=2) + "\n",
              "assets/" + langswitch.JS.name: langswitch.js_text()}
     for l in ctx.langs:
         files[path_home(l).strip("/") + "/index.html" if l != "en" else "index.html"] = build_home(ctx, l)

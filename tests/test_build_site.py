@@ -10,7 +10,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
 import build_site as bs  # noqa: E402
-from ipe_web_kit import journal, redirects  # noqa: E402
+from ipe_web_kit import geo, geocheck, journal, redirects  # noqa: E402
 
 PAIRED = "paper-patch-three-verbs"
 PAIRED_HTML = "journal/" + PAIRED + "/index.html"
@@ -353,6 +353,74 @@ class PublishedAtTest(unittest.TestCase):
         ctx = bs.Ctx(str(root))
         self.assertEqual(ctx.errs, [])
         self.assertEqual(ctx.journal[0]["published_at"], "2026-11-14T10:00:00+09:00")
+
+
+class GeoTest(unittest.TestCase):
+    """The GEO fix: geo.json drives robots.txt and the OG/Twitter cards, and ipe_web_kit.geocheck passes on the built site."""
+
+    @classmethod
+    def setUpClass(cls):
+        cls.ctx = bs.Ctx(str(ROOT))
+        cls.files = bs.build_all(cls.ctx) if not cls.ctx.errs else {}
+        cls.cfg = bs.geo_config()
+
+    def test_geo_json_and_robots_are_generated_build_outputs(self):
+        # geo.json is written by the build; the committed file must be byte-for-byte that same output (check.sh compares it).
+        self.assertIn(bs.GEO_CONFIG, self.files, "geo.json is not part of the build output")
+        want = json.dumps(self.cfg, ensure_ascii=False, indent=2) + "\n"
+        self.assertEqual(self.files[bs.GEO_CONFIG], want)
+        self.assertEqual((ROOT / bs.GEO_CONFIG).read_text(encoding="utf-8"), want)
+        # robots.txt is geo.render_robots(geo.json) byte-for-byte; geocheck's geo.check_robots agrees (no header line).
+        self.assertEqual(self.files["robots.txt"], geo.render_robots(self.cfg))
+        self.assertEqual(geo.check_robots(self.cfg, self.files["robots.txt"]), [])
+        self.assertEqual((ROOT / "robots.txt").read_text(encoding="utf-8"), self.files["robots.txt"])
+
+    def test_robots_mismatch_is_caught(self):
+        # Deliberately wrong: a robots.txt that does not match geo.json must be flagged, not passed.
+        wrong = self.files["robots.txt"].replace("Allow: /\n", "Disallow: /\n", 1)
+        self.assertNotEqual(wrong, self.files["robots.txt"])
+        probs = geo.check_robots(self.cfg, wrong)
+        self.assertTrue(probs, "a robots.txt that differs from geo.json must fail check_robots")
+        self.assertTrue(any("여분" in p or "없음" in p for p in probs), probs)
+
+    def test_every_page_carries_the_og_and_twitter_card(self):
+        # og:image (the shared card, 1200x630) plus twitter:card must be on every indexable page; geocheck agrees.
+        # Retired-language redirect stubs are noindex (and geocheck skips http-equiv=refresh pages), so they are exempt.
+        self.assertIn("assets/og.png", bs.OG_IMAGE)
+        host = self.cfg["host"]
+        checked = 0
+        for f, text in self.files.items():
+            if not f.endswith(".html") or f == "404.html" or "noindex" in text:
+                continue
+            self.assertIn('<meta property="og:image" content="%s' % bs.url("/" + bs.OG_IMAGE), text, f)
+            self.assertIn('<meta property="og:image:width" content="%d">' % bs.OG_IMAGE_W, text, f)
+            self.assertIn('<meta property="og:image:height" content="%d">' % bs.OG_IMAGE_H, text, f)
+            self.assertIn('<meta name="twitter:card" content="summary_large_image">', text, f)
+            self.assertEqual(geocheck.check_html(text, f, host), [], f)
+            checked += 1
+        self.assertGreater(checked, 0)
+
+    def test_geocheck_passes_on_the_built_site(self):
+        # Same as check.sh step "geo": write the build to disk and run ipe_web_kit.geocheck over it.
+        root = Path(tempfile.mkdtemp())
+        for f, text in self.files.items():
+            write(root, f, text)
+        self.assertEqual(geocheck.check_site(root, self.cfg), [])
+
+    def test_geocheck_catches_deliberately_wrong_pages(self):
+        # Deliberately wrong pages must fail: no og:image, two h1, and a non-https canonical.
+        host = self.cfg["host"]
+        good = '<html><head><title>t</title><link rel="canonical" href="https://%s/">' \
+               '<meta property="og:title" content="t"><meta property="og:description" content="d">' \
+               '<meta property="og:image" content="https://%s/assets/og.png"><meta name="twitter:card" content="summary_large_image">' \
+               '</head><body><h1>t</h1></body></html>' % (host, host)
+        self.assertEqual(geocheck.check_html(good, "ok.html", host), [])
+        no_og = good.replace('<meta property="og:image" content="https://%s/assets/og.png">' % host, "")
+        self.assertTrue(any("og:image" in p for p in geocheck.check_html(no_og, "no_og.html", host)))
+        two_h1 = good.replace("</body>", "<h1>again</h1></body>")
+        self.assertTrue(any("h1" in p for p in geocheck.check_html(two_h1, "two_h1.html", host)))
+        bad_canon = good.replace("https://%s/" % host, "http://%s/" % host, 1)
+        self.assertTrue(any("canonical" in p for p in geocheck.check_html(bad_canon, "bad_canon.html", host)))
 
 
 if __name__ == "__main__":
