@@ -1,8 +1,9 @@
 ---
 title: 350 Teile für eine Albumseite
 summary: Eine Seite im Herrscher-Album kostet 350 Teile. Welche Karten kannst du zuerst öffnen und wie viele Teile brauchst du noch für das Porträt?
-date: 2026-12-31
+date: 2027-01-01
 copy_review: iris 2026-12-30
+published_at: 2027-01-01T16:53:59+09:00
 ---
 ## Eine Seite je Herrscher
 

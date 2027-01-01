@@ -1,8 +1,9 @@
 ---
 title: Bir albüm sayfası için 350 parça
 summary: Lord Albümü’nde bir sayfayı tamamlamak için 350 parça gerekir. Önce hangi kartları açabilir, Portre için kaç parça ayırabilirsiniz?
-date: 2026-12-31
+date: 2027-01-01
 copy_review: iris 2026-12-30
+published_at: 2027-01-01T16:53:59+09:00
 ---
 ## Her lord için bir sayfa
 

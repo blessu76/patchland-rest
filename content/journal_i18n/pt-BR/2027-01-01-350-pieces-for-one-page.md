@@ -1,8 +1,9 @@
 ---
 title: 350 peças para completar uma página
 summary: Uma página do Álbum dos Senhores custa 350 peças. Quais cartas você pode abrir primeiro e quantas peças deve reservar para o retrato?
-date: 2026-12-31
+date: 2027-01-01
 copy_review: iris 2026-12-30
+published_at: 2027-01-01T16:53:59+09:00
 ---
 ## Uma página por senhor
 

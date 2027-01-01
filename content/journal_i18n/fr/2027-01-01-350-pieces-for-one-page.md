@@ -1,8 +1,9 @@
 ---
 title: 350 morceaux pour compléter une page
 summary: Une page de l’Album des seigneurs coûte 350 morceaux. Quelles cartes ouvrir en premier et combien de morceaux garder pour le portrait ?
-date: 2026-12-31
+date: 2027-01-01
 copy_review: iris 2026-12-30
+published_at: 2027-01-01T16:53:59+09:00
 ---
 ## Une page par seigneur
 

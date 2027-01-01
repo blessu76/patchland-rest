@@ -1,8 +1,9 @@
 ---
 title: 350 mảnh cho một trang album
 summary: Bạn cần 350 mảnh để hoàn thành một trang trong Album Lãnh Chúa. Bạn có thể mở thẻ nào trước và cần để dành bao nhiêu mảnh cho thẻ Chân dung?
-date: 2026-12-31
+date: 2027-01-01
 copy_review: iris 2026-12-30
+published_at: 2027-01-01T16:53:59+09:00
 ---
 ## Mỗi lãnh chúa một trang
 

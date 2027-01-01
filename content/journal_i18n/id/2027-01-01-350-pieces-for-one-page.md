@@ -1,8 +1,9 @@
 ---
 title: 350 keping untuk satu halaman album
 summary: Satu halaman Album Penguasa membutuhkan 350 keping. Kartu mana yang bisa kamu buka lebih dulu dan berapa keping yang perlu kamu sisihkan untuk Potret?
-date: 2026-12-31
+date: 2027-01-01
 copy_review: iris 2026-12-30
+published_at: 2027-01-01T16:53:59+09:00
 ---
 ## Satu halaman untuk tiap penguasa
 
