@@ -1,8 +1,9 @@
 ---
 title: Les réglages que l’application mémorise
 summary: Les effets sonores et la vibration sont activés par défaut, la musique de fond est coupée. Vous pouvez choisir la langue. L’application ne demande l’autorisation d’envoyer des notifications que si vous activez le rappel de récolte.
-date: 2026-12-31
+date: 2027-01-02
 copy_review: iris 2026-12-30
+published_at: 2027-01-02T13:24:11+09:00
 ---
 ## Son et vibration
 

@@ -1,8 +1,9 @@
 ---
 title: Ajustes que se conservan al volver
 summary: Los efectos de sonido y la vibración vienen activados y la música de fondo, desactivada. Puedes elegir el idioma. La aplicación solo pide permiso para enviar notificaciones cuando activas el aviso de cosecha.
-date: 2026-12-31
+date: 2027-01-02
 copy_review: iris 2026-12-30
+published_at: 2027-01-02T13:24:11+09:00
 ---
 ## Sonido y vibración
 

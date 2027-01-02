@@ -1,8 +1,9 @@
 ---
 title: Những cài đặt được lưu trên thiết bị
 summary: Ban đầu, hiệu ứng âm thanh và rung được bật, còn nhạc nền được tắt. Bạn có thể tự chọn ngôn ngữ. Ứng dụng chỉ xin quyền gửi thông báo khi bạn bật lời nhắc thu hoạch.
-date: 2026-12-31
+date: 2027-01-02
 copy_review: iris 2026-12-30
+published_at: 2027-01-02T13:24:11+09:00
 ---
 ## Âm thanh và rung
 

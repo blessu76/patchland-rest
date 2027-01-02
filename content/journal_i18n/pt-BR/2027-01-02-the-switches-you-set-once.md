@@ -1,8 +1,9 @@
 ---
 title: Ajustes que ficam salvos no aparelho
 summary: Os efeitos sonoros e a vibração começam ativados, e a música de fundo, desativada. Você pode escolher o idioma. O app só pede permissão para enviar notificações quando você ativa o aviso de colheita.
-date: 2026-12-31
+date: 2027-01-02
 copy_review: iris 2026-12-30
+published_at: 2027-01-02T13:24:11+09:00
 ---
 ## Som e vibração
 

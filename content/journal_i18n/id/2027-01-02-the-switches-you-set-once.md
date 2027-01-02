@@ -1,8 +1,9 @@
 ---
 title: Pengaturan yang tersimpan saat kamu kembali
 summary: Efek suara dan getar aktif sejak awal, sedangkan musik latar nonaktif. Kamu bisa memilih bahasa. Aplikasi hanya meminta izin notifikasi saat kamu mengaktifkan pengingat panen.
-date: 2026-12-31
+date: 2027-01-02
 copy_review: iris 2026-12-30
+published_at: 2027-01-02T13:24:11+09:00
 ---
 ## Suara dan getar
 

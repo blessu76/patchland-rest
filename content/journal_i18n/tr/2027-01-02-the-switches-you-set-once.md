@@ -1,8 +1,9 @@
 ---
 title: Uygulamayı yeniden açtığında korunan ayarlar
 summary: Başlangıçta ses efektleri ve titreşim açık, arka plan müziği kapalıdır. Dili kendin seçebilirsin. Uygulama yalnızca hasat hatırlatıcısını açarken bildirim izni ister.
-date: 2026-12-31
+date: 2027-01-02
 copy_review: iris 2026-12-30
+published_at: 2027-01-02T13:24:11+09:00
 ---
 ## Ses ve titreşim
 

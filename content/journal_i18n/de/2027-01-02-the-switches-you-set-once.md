@@ -1,8 +1,9 @@
 ---
 title: Diese Einstellungen bleiben gespeichert
 summary: Soundeffekte und Vibration sind anfangs eingeschaltet, die Hintergrundmusik ist aus. Du kannst die Sprache wählen. Nur beim Einschalten der Ernte-Erinnerung fragt die App nach der Erlaubnis für Mitteilungen.
-date: 2026-12-31
+date: 2027-01-02
 copy_review: iris 2026-12-30
+published_at: 2027-01-02T13:24:11+09:00
 ---
 ## Ton und Vibration
 
